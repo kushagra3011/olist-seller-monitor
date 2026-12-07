@@ -1,0 +1,7 @@
+# Data and generated files (download the data yourself, see README)
+data/
+olist.db
+outputs/
+reports/
+__pycache__/
+*.pyc
